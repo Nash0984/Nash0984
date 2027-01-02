@@ -16,7 +16,7 @@ Public-interest software for tax preparation, benefits eligibility, quality cont
 | [vita-tax-preparation](https://github.com/Nash0984/vita-tax-preparation) | [vita.appliedpolicysystems.com](https://vita.appliedpolicysystems.com) | Practice VITA tax preparation platform using non-filing practice data |
 | [partner-change-reporting](https://github.com/Nash0984/partner-change-reporting) | [verify.appliedpolicysystems.com](https://verify.appliedpolicysystems.com) | Community partner change reporting and benefits verification demonstration portal |
 | [qc_platform](https://github.com/Nash0984/qc_platform) | [qc.appliedpolicysystems.com](https://qc.appliedpolicysystems.com) | Benefits Quality Control System for SNAP and public-benefits case review |
-| [tax-roundtable-companion-site](https://github.com/Nash0984/tax-roundtable-companion-site) | [tax-roundtable.cloud.run](https://tax-roundtable.cloud.run) | Free Tax Preparation Roundtable companion platform |
+| [tax-roundtable-companion-site](https://github.com/Nash0984/tax-roundtable-companion-site) | [free-tax-prep-navigator.cloud.run](https://free-tax-prep-navigator.cloud.run) | Free Tax Prep Navigator: reference site and tools for VITA and TCE volunteers |
 | [tax-and-benefits-jawn](https://github.com/Nash0984/tax-and-benefits-jawn) | No public address yet | Benefits program case system |
 
 ## Engineering Standards
